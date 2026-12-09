@@ -823,6 +823,9 @@ function initializeLevel (level: number) {
     createEnemies()
     spawnGoals()
 }
+controller.player2.onEvent(ControllerEvent.Connected, function () {
+	
+})
 function hasNextLevel () {
     return currentLevel != levelCount
 }
