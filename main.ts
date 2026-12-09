@@ -277,11 +277,11 @@ function animateIdle () {
 function setLevelTileMap (level: number) {
     clearGame()
     if (level == 0) {
-        tiles.setTilemap(tilemap`level`)
+        tiles.setTilemap(tilemap`level_1`)
     } else if (level == 1) {
         tiles.setTilemap(tilemap`level_0`)
     } else if (level == 2) {
-        tiles.setTilemap(tilemap`level_1`)
+        tiles.setTilemap(tilemap`level`)
     } else if (level == 3) {
         tiles.setTilemap(tilemap`level_2`)
     } else if (level == 4) {
