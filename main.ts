@@ -372,7 +372,7 @@ function initializeFlierAnimations () {
         `)
 }
 controller.A.onEvent(ControllerButtonEvent.Pressed, function () {
-    attemptJump()
+	
 })
 function animateRun () {
     mainRunLeft = animation.createAnimation(ActionKind.Walking, 100)
